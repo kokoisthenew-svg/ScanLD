@@ -2788,8 +2788,8 @@ img {
 .barcode-modal {
   position: fixed;
   inset: 0;
-  width: 390px;
-  height: 844px;
+  width: 402px;
+  height: 874px;
   background-color: #ffffff;
   z-index: 1000;
   display: flex;
@@ -2850,8 +2850,7 @@ img {
 }
 
 .modal-barcode-img {
-  width: 100%;
-  max-width: 320px;
+  width: calc(402px - 48px);
   height: auto;
   margin-bottom: 25px;
 }
@@ -2924,14 +2923,6 @@ img {
 
     transition: color 100ms linear, filter 100ms linear;
 }
-
-.shortcut {
-  font-family: 'VIC-SemiBold', -apple-system, sans-serif;
-  font-size: 18px;
-  margin-left: 24px;
-  margin-bottom: 20px;
-}
-
 
 .shortcut {
   font-family: 'VIC-SemiBold', -apple-system, sans-serif;
